@@ -14,6 +14,10 @@ the public Python API surface (`dynamitejobs.DJ`, `dynamitejobs.DJError`,
 
 ---
 
+## [v1.2.15] - 2026-12-14
+
+_No Python API changes in this release. Aligned with DJ Company API server `1.2.15`: creating, trialling or updating a job with a malformed salary now returns a `400` error, raised as `DJError`._
+
 ## [v1.2.12] - 2026-10-07
 
 _No Python API changes in this release. Aligned with DJ Company API server `1.2.12`._
